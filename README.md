@@ -1,3 +1,5 @@
+<h1 align="center">Sooraj Ram</h1>
+
 <p align="center">
   <img src="assets/collage.png" alt="Sixteen of the tools built by Sooraj Ram: Adda, Engram, Inference Switchboard, MyOpenSource, GPU Switchboard, Notice Period, Fastcut, No Fluff, Last Bencher, On Loop, Backable, Front Row, Anasasis, Sembl, ClearCue and Daily Reader" width="100%">
 </p>
@@ -6,7 +8,7 @@
 
 Someone else built it. After that, the founder of that company reached out and offered me a role, which I turned down.
 
-**I'm Sooraj, and I work in Consumer Insights.** I was the first consumer insights hire at 3 of the fastest growing consumer startups in India.
+**I'm Sooraj Ram, and I work in Consumer Insights.** I was the first consumer insights hire at 3 of the fastest growing consumer startups in India.
 
 - **What I did there:** turned insights from a confirmatory test into something that actually drives business growth.
 - **Where it took me:** across all 4Ps, spanning consumer, category, communication / brand and channel.
@@ -166,4 +168,4 @@ And if I'm not solving consumer problems, I'm probably multiplying two 5-digit n
 </tr>
 </table>
 
-**Say hi:** [LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162) · [Medium](https://medium.com/@nytt_liv)
+**Find Sooraj Ram on:** [LinkedIn](https://www.linkedin.com/in/sooraj-ram-4a206a162) · [Medium](https://medium.com/@nytt_liv) · [GitHub](https://github.com/soorajramjs)
