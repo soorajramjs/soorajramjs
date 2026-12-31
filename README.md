@@ -55,6 +55,12 @@ And if I'm not solving consumer problems, I'm probably multiplying two 5-digit n
 <td>Everyone who is building</td>
 </tr>
 <tr>
+<td>Vibe coded tools work, but you don't know what the AI decided for you</td>
+<td><b><a href="https://github.com/soorajramjs/plainlogic-public">PlainLogic</a></b><br>Shows what the code AI wrote really does, as one simple picture</td>
+<td>You see the choices it made without telling you, and what to ask for next</td>
+<td>Vibe coders and non-developers who build with AI</td>
+</tr>
+<tr>
 <td rowspan="4">Products get built before anyone asks what people struggle with</td>
 <td><b><a href="https://github.com/soorajramjs/reddit_sh-tpost_research">Reddit Research</a></b><br>Pulls years of a subreddit into a sheet</td>
 <td>Finds the roughly 4% of threads worth reading</td>
