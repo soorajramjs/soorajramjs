@@ -61,6 +61,12 @@ And if I'm not solving consumer problems, I'm probably multiplying two 5-digit n
 <td>Vibe coders and non-developers who build with AI</td>
 </tr>
 <tr>
+<td>AI names your app with confidence, but never checks if someone has it</td>
+<td><b><a href="https://github.com/soorajramjs/name-jinx">Name Jinx</a></b><br>Checks who already uses a name, and finds ones that look free</td>
+<td>You find out before you build on it, not after it does well</td>
+<td>Vibe coders and anyone naming something new</td>
+</tr>
+<tr>
 <td rowspan="4">Products get built before anyone asks what people struggle with</td>
 <td><b><a href="https://github.com/soorajramjs/reddit_sh-tpost_research">Reddit Research</a></b><br>Pulls years of a subreddit into a sheet</td>
 <td>Finds the roughly 4% of threads worth reading</td>
