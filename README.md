@@ -10,7 +10,7 @@
 
 <p align="center"><picture><img src="assets/profile/funding.webp" width="100%" alt="One of my ideas raised $6Mn in funding. Someone else built it. Later, that company's founder offered me a role. I turned it down. I was not unhappy about it. Perhaps a little not happy. Joking! I was happy my idea was good enough to get funded."></picture></p>
 
-<p align="center"><picture><img src="assets/profile/career.webp" width="100%" alt="I'm Sooraj Ram. First consumer insights hire at 3 of India's fastest growing consumer startups. I turned insights from a test that confirms things into something that drives growth. From idea stage to ₹2,000 Cr+, across all 4Ps, retail, D2C, quick commerce and marketplaces, toiletries to food."></picture></p>
+<p align="center"><picture><img src="assets/profile/career.webp" width="100%" alt="I'm Sooraj Ram. First consumer insights hire at 3 of India's fastest growing consumer startups. I turned insights from a test that confirms things into something that drives growth. Not one company: I've worked at all these stages, from idea to ₹2,000 Cr+, across all 4Ps, retail, D2C, quick commerce and marketplaces, toiletries to food."></picture></p>
 
 <p align="center"><picture><img src="assets/profile/maths.webp" width="100%" alt="When I'm not solving consumer problems, I multiply two 5-digit numbers in my head and write the answer right to left. 48,317 x 72,946 = 3,524,531,882. Go on, grab a calculator. I'll wait."></picture></p>
 
