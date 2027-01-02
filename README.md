@@ -6,6 +6,8 @@
 
 <p align="center"><picture><img src="assets/profile/statement.webp" width="100%" alt="People don't read big blocks of text. So I turned mine into pictures."></picture></p>
 
+<p align="center"><picture><img src="assets/profile/seo.webp" width="100%" alt="Is this bad for SEO? Probably. Text helps people find me. But I'd rather you understand what I've built than find me through a wall of words."></picture></p>
+
 <p align="center"><picture><img src="assets/profile/funding.webp" width="100%" alt="One of my ideas raised $6Mn in funding. Someone else built it. Later, that company's founder offered me a role. I turned it down."></picture></p>
 
 <p align="center"><picture><img src="assets/profile/career.webp" width="100%" alt="I'm Sooraj Ram. First consumer insights hire at 3 of India's fastest growing consumer startups. I turned insights from a test that confirms things into something that drives growth. From idea stage to ₹2,000 Cr+, across all 4Ps, retail, D2C, quick commerce and marketplaces, toiletries to food."></picture></p>
